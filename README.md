@@ -1,7 +1,7 @@
 # Builder's Utils: <Enhance> (BTW:CE Addon)
 ## Features
 ### Command
-/enhance <player> <enhancement name> [value]
+/enhance <player\> <enhancement name\> [value]
 
 [] = optional
 
