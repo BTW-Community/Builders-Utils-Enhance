@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "bu_enhance",
+  "version": "${version}",
+  "name": "Builder's Utils: <Enhance>",
+  "description": "Adds no-clip, configurable reach, flight speed, and more !",
+  "authors": [
+    "DraViGen"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/project/builders-utils-enhance",
+    "sources": "https://github.com/BTW-Community/Builders-Utils-Enhance"
+  },
+  "license": "CC-BY-4.0",
+  "icon": "assets/icon.jpg",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+    ],
+    "btw:addon": [
+      "net.dravigen.bu_enhance.BU_EnhanceAddon"
+    ]
+  },
+  "custom": {
+    "btw:addon_prefix": "EX"
+  },
+  "mixins": [
+    "bu_enhance.mixins.json"
+  ],
+  "accessWidener": "BU_Enhance.accessWidener",
+  "depends": {
+    "fabricloader": ">=0.14.19",
+    "minecraft": "1.6.4"
+  }
+}

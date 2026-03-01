@@ -1,0 +1,3 @@
+bu.enhance.commands.enhance.success=Successfully set %s's %s to %s
+bu.enhance.commmands.enhance.info=Current value of %s: %s
+bu.enhance.commmands.enhance.error=%s doesn't exist

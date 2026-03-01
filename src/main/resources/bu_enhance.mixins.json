@@ -1,0 +1,26 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.dravigen.bu_enhance.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "CommandGameModeMx",
+    "EntityMx",
+    "EntityPlayerMx",
+    "EntityRendererMx",
+    "ItemInWorldManagerMx",
+    "ItemStackMx",
+    "NetServerHandlerMx",
+    "PlaceAsBlockItemMx",
+    "PlayerControllerMPMx",
+    "WorldMx"
+  ],
+  "client": [
+    "EntityPlayerSPMx",
+    "GuiIngameMx",
+    "MinecraftMx"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
